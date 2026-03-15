@@ -2,8 +2,6 @@
 
 A responsive and user-friendly web application for booking rental cars. Customers can browse available vehicles, select dates via a calendar interface, view booking details, and make secure payments via Razorpay. The app also supports user authentication and booking history.
 
----
-
 ## ✨ Features
 
 - 🔍 Browse and search for available rental cars
